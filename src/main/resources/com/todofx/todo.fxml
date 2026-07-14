@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.todofx.TodoController"
+      prefWidth="450" prefHeight="600"
+      stylesheets="@css/style.css" styleClass="app-container" spacing="20">
+    
+    <padding>
+        <Insets top="25" right="25" bottom="25" left="25" />
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <VBox>
+            <Label text="Remind Task -" styleClass="header-title" />
+            <Label text="Ranger vos journées sans rien oublier." styleClass="header-subtitle" />
+        </VBox>
+    </HBox>
+
+    <VBox styleClass="form-box" spacing="12">
+        <TextField fx:id="titleInput" promptText="Titre ..." styleClass="custom-input, font-bold" />
+        <TextField fx:id="descInput" promptText="Descriptions ..." styleClass="custom-input, font-thin" />
+        <Button text="AJOUTER LA TACHE" fx:id="btnAdd" onAction="#handleAddTask" prefWidth="400" styleClass="btn-add" />
+    </VBox>
+
+    <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS" styleClass="task-scrollpane">
+        <VBox fx:id="taskContainer" spacing="12" styleClass="task-list-container">
+            </VBox>
+    </ScrollPane>
+
+    <HBox alignment="CENTER_RIGHT" spacing="15" styleClass="action-bar">
+        <Label fx:id="statsLabel" text="0 tâche" styleClass="stats-text" />
+        <Region HBox.hgrow="ALWAYS" />
+        <Button text="Supprimer les tâches términées" onAction="#handleDeleteChecked" styleClass="btn-delete" />
+    </HBox>
+
+</VBox>

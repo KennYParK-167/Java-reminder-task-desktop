@@ -1,0 +1,132 @@
+.app-container {
+    -fx-background-color: #ffffff;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+
+.header-icon {
+    -fx-font-size: 26px;
+}
+
+.header-title {
+    -fx-text-fill: #ea00ff;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.header-subtitle {
+    -fx-text-fill: #5f7588;
+    -fx-font-size: 12px;
+}
+
+.form-box {
+    -fx-background-color: #f5f5f5;
+    -fx-padding: 10px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #dddddd;
+    -fx-border-radius: 10px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.15), 8, 0, 0, 4);
+}
+
+.custom-input {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #5d5d5d;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px;
+    -fx-border-color: #dddddd;
+}
+
+.custom-input:focused {
+    -fx-border-color: #ea00ff;
+}
+
+.font-bold {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.font-thin {
+    -fx-font-weight: normal;
+    -fx-font-size: 12px;
+    -fx-text-fill: #a0aec0;
+}
+
+.btn-add {
+    -fx-background-color: #ea00ff;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px;
+    -fx-cursor: hand;
+}
+
+.btn-add:hover {
+    -fx-background-color: #ea00ff;
+}
+
+.task-scrollpane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-viewport-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.task-list-container {
+    -fx-background-color: transparent;
+}
+
+.task-box {
+    -fx-background-color: #fafafa;
+    -fx-padding: 15px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #dddddd;
+    -fx-border-radius: 10px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.15), 8, 0, 0, 4);
+}
+
+.task-title {
+    -fx-text-fill: #2b2b2b;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.task-desc {
+    -fx-text-fill: #afafaf;
+    -fx-font-size: 11px;
+}
+
+.task-checkbox .box {
+    -fx-background-color: #ffffff;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-border-color: #2b2b2b;
+    -fx-padding: 3px;
+}
+
+.task-checkbox:selected .box {
+    -fx-background-color: #ea00ff;
+    -fx-border-color: #ea00ff;
+}
+
+.task-checkbox:selected .mark {
+    -fx-background-color: white;
+}
+
+.stats-text {
+    -fx-text-fill: #5f7588;
+    -fx-font-size: 12px;
+}
+
+.btn-delete {
+    -fx-background-color: #ff5555;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 15px;
+    -fx-cursor: hand;
+}
+
+.btn-delete:hover {
+    -fx-background-color: #d32f2f;
+}
